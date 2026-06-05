@@ -1,0 +1,24 @@
+{
+  "type": "deformable",
+  "patient_id": "demo",
+  "elapsed_time": 24.353181838989258,
+  "final_metric": -0.7264923756918101,
+  "iterations": 18,
+  "shape": [
+    128,
+    128,
+    64
+  ],
+  "method": "SimpleITK_BSpline",
+  "fixed_spacing": [
+    1.0,
+    1.0,
+    3.0
+  ],
+  "moving_spacing": [
+    1.0,
+    1.0,
+    3.0
+  ],
+  "status": "completed"
+}

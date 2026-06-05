@@ -1,0 +1,20 @@
+{
+  "patient_id": "test_demo",
+  "elapsed_time": 0.03806900978088379,
+  "density_stats": {
+    "mean": 0.24348685145378113,
+    "std": 0.39659249782562256,
+    "min": 0.0010000000474974513,
+    "max": 1.0892908573150635,
+    "median": 0.002548251999542117
+  },
+  "tissue_counts": {
+    "Soft tissue": 1048576
+  },
+  "shape": [
+    128,
+    128,
+    64
+  ],
+  "status": "completed"
+}

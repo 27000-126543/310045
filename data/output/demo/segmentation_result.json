@@ -1,0 +1,39 @@
+{
+  "patient_id": "demo",
+  "elapsed_time": 41.91192889213562,
+  "organs": [
+    "PTV 7000",
+    "PTV 6000",
+    "Spinal Cord",
+    "Heart"
+  ],
+  "volumes": {
+    "PTV 7000": {
+      "voxels": 729561,
+      "volume_cc": 2188.683
+    },
+    "PTV 6000": {
+      "voxels": 14231,
+      "volume_cc": 42.693
+    },
+    "Spinal Cord": {
+      "voxels": 304753,
+      "volume_cc": 914.259
+    },
+    "Heart": {
+      "voxels": 31,
+      "volume_cc": 0.093
+    }
+  },
+  "shape": [
+    128,
+    128,
+    64
+  ],
+  "spacing": [
+    1.0,
+    1.0,
+    3.0
+  ],
+  "status": "completed"
+}

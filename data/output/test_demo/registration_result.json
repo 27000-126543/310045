@@ -1,0 +1,13 @@
+{
+  "type": "rigid",
+  "patient_id": "test_demo",
+  "elapsed_time": 0.18155169486999512,
+  "final_metric": -0.5479184771982525,
+  "iterations": 9,
+  "shape": [
+    128,
+    128,
+    64
+  ],
+  "status": "completed"
+}

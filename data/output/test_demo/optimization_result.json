@@ -1,0 +1,373 @@
+{
+  "patient_id": "test_demo",
+  "method": "gradient",
+  "optimized_weights": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "history": [
+    {
+      "iteration": 0,
+      "loss": 4900.0025,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 1,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 2,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 3,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 4,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 5,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 6,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 7,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 8,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 9,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 10,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 11,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 12,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 13,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 14,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 15,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 16,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 17,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 18,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 19,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 20,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 21,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 22,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 23,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 24,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 25,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 26,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 27,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 28,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "iteration": 29,
+      "loss": 4900.01,
+      "coverage": 0.0,
+      "oar_violations": 0,
+      "weights": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "status": "completed"
+}
